@@ -1,0 +1,6 @@
+{
+  "name": "Kinata Sorvetes Artesanais",
+  "description": "Site institucional premium da Kinata Sorvetes Artesanais em Barretos. Experiência gastronômica artesanal, sofisticação e sabores exclusivos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
